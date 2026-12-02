@@ -1,0 +1,717 @@
+{
+  "name": "Iceland",
+  "slug": "iceland",
+  "iso2": "IS",
+  "accent": "#02529C",
+  "capital": "Reykjavík",
+  "officialName": "Lýðveldið Ísland",
+  "tagline": "Reykjavík and the landshlutar, through Kristrún Frostadóttir's cabinet.",
+  "population": "About 390,000",
+  "departmentsOnline": 11,
+  "languages": [
+    "Icelandic"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Frostadóttir's cabinet, including the January 2026 education change.",
+    "Region, municipality and locality.",
+    "Kennitala, health and education stay on their own desks."
+  ],
+  "priorityServices": [
+    "forsaetis",
+    "utanrikis",
+    "felags",
+    "fjarmala",
+    "innvida",
+    "umhverfi"
+  ],
+  "nationalFocus": "Keep Heilsuvera and the health minister together, and school files with education and children.",
+  "geo": {
+    "levels": [
+      "Landshluti",
+      "Sveitarfélag",
+      "Þéttbýli"
+    ],
+    "regions": [
+      {
+        "name": "Höfuðborgarsvæðið",
+        "districts": [
+          {
+            "name": "Reykjavík",
+            "areas": [
+              "Miðborg",
+              "Vesturbær",
+              "Breiðholt"
+            ]
+          },
+          {
+            "name": "Kópavogur",
+            "areas": [
+              "Kópavogur",
+              "Smárahverfi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Suðurnes",
+        "districts": [
+          {
+            "name": "Reykjanesbær",
+            "areas": [
+              "Keflavík",
+              "Njarðvík"
+            ]
+          },
+          {
+            "name": "Grindavík",
+            "areas": [
+              "Grindavík",
+              "Hafnir"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Suðurland",
+        "districts": [
+          {
+            "name": "Árborg",
+            "areas": [
+              "Selfoss",
+              "Eyrarbakki"
+            ]
+          },
+          {
+            "name": "Vestmannaeyjar",
+            "areas": [
+              "Vestmannaeyjar",
+              "Heimaey"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vesturland",
+        "districts": [
+          {
+            "name": "Akranes",
+            "areas": [
+              "Akranes",
+              "Innnes"
+            ]
+          },
+          {
+            "name": "Borgarbyggð",
+            "areas": [
+              "Borgarnes",
+              "Bifröst"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vestfirðir",
+        "districts": [
+          {
+            "name": "Ísafjarðarbær",
+            "areas": [
+              "Ísafjörður",
+              "Bolungarvík"
+            ]
+          },
+          {
+            "name": "Vesturbyggð",
+            "areas": [
+              "Patreksfjörður",
+              "Bíldudalur"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Norðurland eystra",
+        "districts": [
+          {
+            "name": "Akureyri",
+            "areas": [
+              "Akureyri",
+              "Hrísey"
+            ]
+          },
+          {
+            "name": "Norðurþing",
+            "areas": [
+              "Húsavík",
+              "Kópasker"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Austurland",
+        "districts": [
+          {
+            "name": "Fjarðabyggð",
+            "areas": [
+              "Eskifjörður",
+              "Neskaupstaður"
+            ]
+          },
+          {
+            "name": "Múlaþing",
+            "areas": [
+              "Egilsstaðir",
+              "Seyðisfjörður"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state and the prime minister, leading a coalition in the Althing, heads the government.",
+  "executive": "President Halla Tómasdóttir is head of state and Prime Minister Kristrún Frostadóttir has led the cabinet since 21 December 2024. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Iceland services for Prime Minister Kristrún Frostadóttir: the health ministry, education and children, and the environment and energy minister, from Reykjavík to the landshlutar.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Kristr%C3%BAn_Frostad%C3%B3ttir",
+    "https://www.stjornarradid.is/"
+  ],
+  "ministries": [
+    {
+      "slug": "forsaetis",
+      "name": "Forsætisráðuneytið (Prime Minister's Office)",
+      "description": "Forsætisráðuneytið (Prime Minister's Office) is the desk residents of Lýðveldið Ísland use for Stjórnarsáttmáli, Ákvörðun ríkisstjórnar, and Erindi til forsætisráðuneytis. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Stjórnarsáttmáli",
+          "description": "Stjórnarsáttmáli is a live service of Forsætisráðuneytið (Prime Minister's Office). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ákvörðun ríkisstjórnar",
+          "description": "Ákvörðun ríkisstjórnar is a live service of Forsætisráðuneytið (Prime Minister's Office). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Erindi til forsætisráðuneytis",
+          "description": "Erindi til forsætisráðuneytis is a live service of Forsætisráðuneytið (Prime Minister's Office). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Stjórnarsáttmáli file was sent back because the name on the form does not match the civil register used by Forsætisráðuneytið (Prime Minister's Office).",
+        "The receipt for Ákvörðun ríkisstjórnar is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Erindi til forsætisráðuneytis without travelling twice."
+      ],
+      "documentTips": [
+        "For Stjórnarsáttmáli, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Ákvörðun ríkisstjórnar, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Stjórnarsáttmáli",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Forsætisráðuneytið (Prime Minister's Office). Ask whether Stjórnarsáttmáli is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Stjórnarsáttmáli with the name and date already held for Ákvörðun ríkisstjórnar."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Erindi til forsætisráðuneytis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "utanrikis",
+      "name": "Utanríkisráðuneytið (Foreign Affairs)",
+      "description": "Utanríkisráðuneytið (Foreign Affairs) is the desk residents of Lýðveldið Ísland use for Íslenskt vegabréf, Staðfesting skjala, and Skráning Íslendings erlendis. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Íslenskt vegabréf",
+          "description": "Íslenskt vegabréf is a live service of Utanríkisráðuneytið (Foreign Affairs). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Staðfesting skjala",
+          "description": "Staðfesting skjala is a live service of Utanríkisráðuneytið (Foreign Affairs). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Skráning Íslendings erlendis",
+          "description": "Skráning Íslendings erlendis is a live service of Utanríkisráðuneytið (Foreign Affairs). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Íslenskt vegabréf file was sent back because the name on the form does not match the civil register used by Utanríkisráðuneytið (Foreign Affairs).",
+        "The receipt for Staðfesting skjala is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Skráning Íslendings erlendis without travelling twice."
+      ],
+      "documentTips": [
+        "For Íslenskt vegabréf, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Staðfesting skjala, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Íslenskt vegabréf",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Utanríkisráðuneytið (Foreign Affairs). Ask whether Íslenskt vegabréf is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Íslenskt vegabréf with the name and date already held for Staðfesting skjala."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Skráning Íslendings erlendis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "felags",
+      "name": "Félags- og húsnæðismálaráðuneytið (Social Affairs and Housing)",
+      "description": "Félags- og húsnæðismálaráðuneytið (Social Affairs and Housing) is the desk residents of Lýðveldið Ísland use for Húsnæðisbætur, Félagsleg aðstoð, and Örorkumat. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "Húsnæðisbætur",
+          "description": "Húsnæðisbætur is a live service of Félags- og húsnæðismálaráðuneytið (Social Affairs and Housing). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Félagsleg aðstoð",
+          "description": "Félagsleg aðstoð is a live service of Félags- og húsnæðismálaráðuneytið (Social Affairs and Housing). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Örorkumat",
+          "description": "Örorkumat is a live service of Félags- og húsnæðismálaráðuneytið (Social Affairs and Housing). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Húsnæðisbætur file was sent back because the name on the form does not match the civil register used by Félags- og húsnæðismálaráðuneytið (Social Affairs and Housing).",
+        "The receipt for Félagsleg aðstoð is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Örorkumat without travelling twice."
+      ],
+      "documentTips": [
+        "For Húsnæðisbætur, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Félagsleg aðstoð, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Húsnæðisbætur",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Félags- og húsnæðismálaráðuneytið (Social Affairs and Housing). Ask whether Húsnæðisbætur is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Húsnæðisbætur with the name and date already held for Félagsleg aðstoð."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Örorkumat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fjarmala",
+      "name": "Fjármála- og efnahagsráðuneytið (Finance and Economic Affairs)",
+      "description": "Fjármála- og efnahagsráðuneytið (Finance and Economic Affairs) is the desk residents of Lýðveldið Ísland use for Skattframtal, Staðgreiðsla, and Skuldleysisvottorð. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Skattframtal",
+          "description": "Skattframtal is a live service of Fjármála- og efnahagsráðuneytið (Finance and Economic Affairs). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Staðgreiðsla",
+          "description": "Staðgreiðsla is a live service of Fjármála- og efnahagsráðuneytið (Finance and Economic Affairs). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Skuldleysisvottorð",
+          "description": "Skuldleysisvottorð is a live service of Fjármála- og efnahagsráðuneytið (Finance and Economic Affairs). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Skattframtal file was sent back because the name on the form does not match the civil register used by Fjármála- og efnahagsráðuneytið (Finance and Economic Affairs).",
+        "The receipt for Staðgreiðsla is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Skuldleysisvottorð without travelling twice."
+      ],
+      "documentTips": [
+        "For Skattframtal, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Staðgreiðsla, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Skattframtal",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Fjármála- og efnahagsráðuneytið (Finance and Economic Affairs). Ask whether Skattframtal is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Skattframtal with the name and date already held for Staðgreiðsla."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Skuldleysisvottorð."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "innvida",
+      "name": "Innviðaráðuneytið (Transport and Local Government)",
+      "description": "Innviðaráðuneytið (Transport and Local Government) is the desk residents of Lýðveldið Ísland use for Ökuskírteini, Skráning ökutækis, and Sveitarstjórnarmál. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Bus",
+      "services": [
+        {
+          "name": "Ökuskírteini",
+          "description": "Ökuskírteini is a live service of Innviðaráðuneytið (Transport and Local Government). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Skráning ökutækis",
+          "description": "Skráning ökutækis is a live service of Innviðaráðuneytið (Transport and Local Government). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sveitarstjórnarmál",
+          "description": "Sveitarstjórnarmál is a live service of Innviðaráðuneytið (Transport and Local Government). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Ökuskírteini file was sent back because the name on the form does not match the civil register used by Innviðaráðuneytið (Transport and Local Government).",
+        "The receipt for Skráning ökutækis is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Sveitarstjórnarmál without travelling twice."
+      ],
+      "documentTips": [
+        "For Ökuskírteini, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Skráning ökutækis, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ökuskírteini",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Innviðaráðuneytið (Transport and Local Government). Ask whether Ökuskírteini is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Ökuskírteini with the name and date already held for Skráning ökutækis."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Sveitarstjórnarmál."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "umhverfi",
+      "name": "Umhverfis-, orku- og loftslagsráðuneytið (Environment, Energy and Climate)",
+      "description": "Umhverfis-, orku- og loftslagsráðuneytið (Environment, Energy and Climate) is the desk residents of Lýðveldið Ísland use for Orkusamningur, Skipulagsmál, and Loftslagsstyrkur. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Orkusamningur",
+          "description": "Orkusamningur is a live service of Umhverfis-, orku- og loftslagsráðuneytið (Environment, Energy and Climate). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Skipulagsmál",
+          "description": "Skipulagsmál is a live service of Umhverfis-, orku- og loftslagsráðuneytið (Environment, Energy and Climate). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Loftslagsstyrkur",
+          "description": "Loftslagsstyrkur is a live service of Umhverfis-, orku- og loftslagsráðuneytið (Environment, Energy and Climate). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Orkusamningur file was sent back because the name on the form does not match the civil register used by Umhverfis-, orku- og loftslagsráðuneytið (Environment, Energy and Climate).",
+        "The receipt for Skipulagsmál is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Loftslagsstyrkur without travelling twice."
+      ],
+      "documentTips": [
+        "For Orkusamningur, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Skipulagsmál, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Orkusamningur",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Umhverfis-, orku- og loftslagsráðuneytið (Environment, Energy and Climate). Ask whether Orkusamningur is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Orkusamningur with the name and date already held for Skipulagsmál."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Loftslagsstyrkur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "menning",
+      "name": "Menningar-, nýsköpunar- og háskólaráðuneytið (Culture, Innovation and Universities)",
+      "description": "Menningar-, nýsköpunar- og háskólaráðuneytið (Culture, Innovation and Universities) is the desk residents of Lýðveldið Ísland use for Háskólainnganga, Nýsköpunarstyrkur, and Menningarstyrkur. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "University",
+      "services": [
+        {
+          "name": "Háskólainnganga",
+          "description": "Háskólainnganga is a live service of Menningar-, nýsköpunar- og háskólaráðuneytið (Culture, Innovation and Universities). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Nýsköpunarstyrkur",
+          "description": "Nýsköpunarstyrkur is a live service of Menningar-, nýsköpunar- og háskólaráðuneytið (Culture, Innovation and Universities). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Menningarstyrkur",
+          "description": "Menningarstyrkur is a live service of Menningar-, nýsköpunar- og háskólaráðuneytið (Culture, Innovation and Universities). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Háskólainnganga file was sent back because the name on the form does not match the civil register used by Menningar-, nýsköpunar- og háskólaráðuneytið (Culture, Innovation and Universities).",
+        "The receipt for Nýsköpunarstyrkur is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Menningarstyrkur without travelling twice."
+      ],
+      "documentTips": [
+        "For Háskólainnganga, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Nýsköpunarstyrkur, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Háskólainnganga",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Menningar-, nýsköpunar- og háskólaráðuneytið (Culture, Innovation and Universities). Ask whether Háskólainnganga is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Háskólainnganga with the name and date already held for Nýsköpunarstyrkur."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Menningarstyrkur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "menntun",
+      "name": "Mennta- og barnamálaráðuneytið (Education and Children)",
+      "description": "Mennta- og barnamálaráðuneytið (Education and Children) is the desk residents of Lýðveldið Ísland use for Grunnskólaskráning, Samræmt próf, and Barnabætur. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Grunnskólaskráning",
+          "description": "Grunnskólaskráning is a live service of Mennta- og barnamálaráðuneytið (Education and Children). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Samræmt próf",
+          "description": "Samræmt próf is a live service of Mennta- og barnamálaráðuneytið (Education and Children). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Barnabætur",
+          "description": "Barnabætur is a live service of Mennta- og barnamálaráðuneytið (Education and Children). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Grunnskólaskráning file was sent back because the name on the form does not match the civil register used by Mennta- og barnamálaráðuneytið (Education and Children).",
+        "The receipt for Samræmt próf is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Barnabætur without travelling twice."
+      ],
+      "documentTips": [
+        "For Grunnskólaskráning, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Samræmt próf, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Grunnskólaskráning",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Mennta- og barnamálaráðuneytið (Education and Children). Ask whether Grunnskólaskráning is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Grunnskólaskráning with the name and date already held for Samræmt próf."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Barnabætur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "heilbrigdi",
+      "name": "Heilbrigðisráðuneytið (Health)",
+      "description": "Heilbrigðisráðuneytið (Health) is the desk residents of Lýðveldið Ísland use for Heilsuvera skráning, Sjúkratryggingar, and Bólusetningarvottorð. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Heilsuvera skráning",
+          "description": "Heilsuvera skráning is a live service of Heilbrigðisráðuneytið (Health). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sjúkratryggingar",
+          "description": "Sjúkratryggingar is a live service of Heilbrigðisráðuneytið (Health). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Bólusetningarvottorð",
+          "description": "Bólusetningarvottorð is a live service of Heilbrigðisráðuneytið (Health). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Heilsuvera skráning file was sent back because the name on the form does not match the civil register used by Heilbrigðisráðuneytið (Health).",
+        "The receipt for Sjúkratryggingar is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Bólusetningarvottorð without travelling twice."
+      ],
+      "documentTips": [
+        "For Heilsuvera skráning, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Sjúkratryggingar, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Heilsuvera skráning",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Heilbrigðisráðuneytið (Health). Ask whether Heilsuvera skráning is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Heilsuvera skráning with the name and date already held for Sjúkratryggingar."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Bólusetningarvottorð."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "domsmal",
+      "name": "Dómsmálaráðuneytið (Justice)",
+      "description": "Dómsmálaráðuneytið (Justice) is the desk residents of Lýðveldið Ísland use for Sakavottorð, Lögregluyfirlit, and Réttaraðstoð. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Sakavottorð",
+          "description": "Sakavottorð is a live service of Dómsmálaráðuneytið (Justice). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Lögregluyfirlit",
+          "description": "Lögregluyfirlit is a live service of Dómsmálaráðuneytið (Justice). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Réttaraðstoð",
+          "description": "Réttaraðstoð is a live service of Dómsmálaráðuneytið (Justice). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Sakavottorð file was sent back because the name on the form does not match the civil register used by Dómsmálaráðuneytið (Justice).",
+        "The receipt for Lögregluyfirlit is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Réttaraðstoð without travelling twice."
+      ],
+      "documentTips": [
+        "For Sakavottorð, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Lögregluyfirlit, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Sakavottorð",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Dómsmálaráðuneytið (Justice). Ask whether Sakavottorð is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Sakavottorð with the name and date already held for Lögregluyfirlit."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Réttaraðstoð."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "idnadur",
+      "name": "Atvinnuvegaráðuneytið (Industries)",
+      "description": "Atvinnuvegaráðuneytið (Industries) is the desk residents of Lýðveldið Ísland use for Fyrirtækjaskrá, Fiskveiðileyfi, and Landbúnaðarstyrkur. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Fyrirtækjaskrá",
+          "description": "Fyrirtækjaskrá is a live service of Atvinnuvegaráðuneytið (Industries). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fiskveiðileyfi",
+          "description": "Fiskveiðileyfi is a live service of Atvinnuvegaráðuneytið (Industries). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Landbúnaðarstyrkur",
+          "description": "Landbúnaðarstyrkur is a live service of Atvinnuvegaráðuneytið (Industries). The counter in Lýðveldið Ísland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Fyrirtækjaskrá file was sent back because the name on the form does not match the civil register used by Atvinnuvegaráðuneytið (Industries).",
+        "The receipt for Fiskveiðileyfi is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Landbúnaðarstyrkur without travelling twice."
+      ],
+      "documentTips": [
+        "For Fyrirtækjaskrá, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Fiskveiðileyfi, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fyrirtækjaskrá",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Atvinnuvegaráðuneytið (Industries). Ask whether Fyrirtækjaskrá is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Fyrirtækjaskrá with the name and date already held for Fiskveiðileyfi."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Landbúnaðarstyrkur."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
